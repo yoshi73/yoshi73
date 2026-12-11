@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1400&color=4DE1A7&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+yoshi+%F0%9F%91%8B;Maps+%C3%97+Video+%C3%97+Data;Press+one+button.+Land+anywhere+on+Earth." alt="Typing intro" />
+<a href="https://teleport-world.vercel.app"><img src="assets/banner.jpg" alt="Teleport — one tap, anywhere on Earth" width="100%" /></a>
+
+### Hi, I'm yoshi 👋
 
 **Data & AI engineer in Japan.** I build small products with **maps × video × data**.<br>
 地図・動画・データで、ちょっと便利で楽しいものを作っています。
