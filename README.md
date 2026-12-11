@@ -1,4 +1,4 @@
-# Yoshihiro Hattori
+# yoshi73
 
 Data & AI engineer based in Japan. I build small products with maps, video and data.
 地図・動画・データで、ちょっと便利なものを作っています。
