@@ -8,7 +8,7 @@ Data & AI engineer based in Japan. I build small products with maps, video and d
 | | Project | |
 |---|---|---|
 | 🌏 | **[Teleport](https://teleport-world.vercel.app)** | One tap warps you somewhere in the world and plays a walking video of that street. 293 places, model itineraries for 9 cities. ボタンひとつで世界の街歩き動画へワープ |
-| ⛳ | **[Shotlog](https://github.com/yoshi73/Shotlog)** | Record each shot during a golf round and keep it by hole and club. ラウンド中のショットを撮って、ホール・クラブごとに残すアプリ |
+| ⛳ | **Shotlog** (in development) | Record each shot during a golf round and keep it by hole and club. ラウンド中のショットを撮って、ホール・クラブごとに残すアプリ（開発中） |
 | 📊 | **[Y's DATA Dashboard](https://github.com/yoshi73/ysdata-dashboard)** | Analytics dashboard for my YouTube channel (Streamlit × YouTube Analytics API). YouTubeチャンネルの分析ダッシュボード |
 | 🍜 | **[Restaurant Stock](https://claude.ai/artifact/QT6BoZXrjUF5ukdDUC69TC)** | A searchable list of restaurants for picking a venue with friends. 飲み会の会場を探して候補を共有できるリスト |
 
